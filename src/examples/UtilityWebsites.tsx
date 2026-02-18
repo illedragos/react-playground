@@ -19,6 +19,10 @@ const utilityWebsites: Website[] = [
     website: "https://skills.sh/",
     description: "Skill-based learning tracks to improve developer abilities.",
   },
+  {
+    website: "https://squoosh.app/",
+    description: "Free online image compression tool for optimizing images.",
+  },
 ];
 
 export default function UtilityWebsites() {
