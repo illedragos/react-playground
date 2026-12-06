@@ -23,6 +23,22 @@ const utilityWebsites: Website[] = [
     website: "https://squoosh.app/",
     description: "Free online image compression tool for optimizing images.",
   },
+  {
+    website: "https://visualgo.net/",
+    description:
+      "VisuAlgo: step-by-step animations of data structures and algorithms (hash tables, sorting, linked lists, BST, heap, graph traversal).",
+  },
+  {
+    website: "https://csvistool.com/",
+    description:
+      "CS 1332 Visualization Tool: visualizer for lists, queues, BST, AVL, heap, skip list, sorting and graphs; an alternative to VisuAlgo.",
+  },
+  {
+    website:
+      "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-fall-2011/",
+    description:
+      "MIT 6.006 Introduction to Algorithms (Fall 2011): full university course with lectures on algorithms, complexity, hashing, sorting and graphs (videos also on YouTube).",
+  },
 ];
 
 export default function UtilityWebsites() {
